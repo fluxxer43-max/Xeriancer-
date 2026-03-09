@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Fluxxer</title>
+
+<style>
+body{
+background:black;
+color:white;
+font-family:Arial;
+text-align:center;
+padding-top:100px;
+}
+
+img{
+width:120px;
+border-radius:50%;
+}
+
+button{
+display:block;
+margin:15px auto;
+padding:12px 25px;
+border:none;
+border-radius:20px;
+background:#00ffcc;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#00cc99;
+}
+</style>
+
+</head>
+
+<body>
+
+<img src="https://i.imgur.com/8Km9tLL.png">
+
+<h1>
